@@ -2,6 +2,10 @@
 
 This project is a web application that uses ML to predict NBA match outcomes
 
+## Summary
+
+This is summary
+
 ## Getting Started
 
 To run this project (FOR NOW):
