@@ -4,7 +4,10 @@ This project is a web application that uses ML to predict NBA match outcomes
 
 ## Summary
 
-This is summary
+🏀 NetGainNBA
+
+NetGainNBA is a machine learning–powered NBA playoff predictor that combines TabNet Neural Networks, clustering analysis, and an interactive simulation frontend to forecast playoff outcomes and provide insights into player and team playstyles.
+
 
 ## Getting Started
 
